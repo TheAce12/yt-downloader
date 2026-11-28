@@ -52,6 +52,10 @@ Run `build.bat`. It installs PyInstaller and writes `dist\YT Downloader.exe`.
 
 Neither tool is included in this repository. The app downloads them when you press **Install tools**.
 
+## License
+
+MIT with the [Commons Clause](https://commonsclause.com). Anyone can use, copy, change and share this app, including content creators and companies who use it for paid work. You may not sell the app itself, or sell a product or service whose value comes mainly from it. See [LICENSE](LICENSE).
+
 ## Responsible use
 
 Only download videos you have the right to download, and follow YouTube's Terms of Service and copyright law where you live.
