@@ -1,0 +1,19 @@
+# Build output
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Tools the app installs next to itself
+*.exe
+_internal/
+*.zip
+*.part
+
+# Downloaded media
+*.mp4
+*.mp3
+*.m4a
+*.webm
+*.mkv
