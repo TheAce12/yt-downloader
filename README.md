@@ -7,6 +7,7 @@ A small Windows app that downloads YouTube videos as MP4 (video and sound in one
 ## Features
 
 - MP4 or MP3 in one click
+- Spotify mode: paste a Spotify song link and get an MP3 with the album cover, title, artist and year built in. The app reads the song details from Spotify and downloads the matching audio from YouTube. It never touches Spotify's own audio.
 - Mix and playlist links (`&list=...`, `&start_radio=1`) download only the linked video
 - Live progress with percentage, size, speed and time left
 - Cancel a download partway through
@@ -18,6 +19,8 @@ A small Windows app that downloads YouTube videos as MP4 (video and sound in one
 2. Put it in a folder of its own, for example `Documents\YT Downloader`. Downloads are saved next to the exe.
 3. Open it and press **Install tools**. This puts yt-dlp (about 23 MB) and FFmpeg (about 205 MB) in the same folder. You only do this once.
 4. Paste a link, pick MP4 or MP3, and press **Download**.
+
+For Spotify, paste a song link (`open.spotify.com/track/...`). The app switches to Spotify mode and turns green on its own. Album and playlist links aren't supported, so open the song and copy its own link.
 
 The exe isn't code-signed, so Windows SmartScreen may say it's from an unknown publisher. Click **More info**, then **Run anyway**.
 
